@@ -2,9 +2,9 @@
 
 A reproducible Python workflow for the two supplied datasets. The program processes **raw** CSV files; the cleaned CSV files are retained as reference inputs for validation only.
 
-## Research objectives and exactly three visualizations
+## Research objectives and exactly four visualizations
 
-The workflow creates **exactly three PNG visualizations**: one for T9_14 and two for T9_18. It removes older PNGs in the visualization output folder before creating the three current figures, preventing stale extra charts from remaining after reruns.
+The workflow creates **exactly four PNG visualizations**: two for T9_14 and two for T9_18. It removes older PNGs in the visualization output folder before creating the four current figures, preventing stale extra charts from remaining after reruns.
 
 1. **T9_14 — Line graph:** government medical practitioners by category (Doctors, Dentists, Nurses, and Midwives), with all available years from 2013–2023 on the x-axis.
 2. **T9_18 — Grouped bar graph:** nationwide regulated hospital totals by year (2020–2024), with Government and Private bars side by side for each year.
@@ -78,7 +78,7 @@ python -m unittest discover -s tests -v
 - normalized wide-format copies
 - `outputs/reports/validation_report.txt`
 - practitioner and hospital summary/statistics CSV files
-- Exactly three PNG visualizations in `outputs/visualizations/` (one practitioner line graph, one hospital sector bar graph, and one regional hospital heatmap)
+- Exactly four PNG visualizations in `outputs/visualizations/` (practitioner line graph and regional heatmap; hospital sector bar graph and regional hospital heatmap)
 
 ## Data handling and interpretation notes
 
